@@ -1,0 +1,8 @@
+letra,origen,frames,angular_med,angular_p90,contacto_med_palmas,contacto_p90_palmas,frames_en_canonica_pct,criterio_peor,criterio_peor_med,detalle
+A,horizontal,14,21.31,28.96,,,0.0,menique flex,28.78,indice flex 19; medio flex 20; anular flex 23; menique flex 29
+S,vertical,14,13.6,18.05,,,0.0,indice flex,15.27,indice flex 15; medio flex 13; anular flex 9; menique flex 10
+L,horizontal,14,21.42,24.57,,,0.0,menique flex,24.57,indice flex 0; pulgar flex 0; medio flex 22; anular flex 22; menique flex 25
+M,horizontal,14,25.73,51.67,,,0.0,menique flex,50.23,indice-medio juntos 2; medio-anular juntos 0; pulgar flex 50; menique flex 50
+N,horizontal,14,40.67,47.77,,,0.0,anular flex,44.71,indice-medio juntos 5; pulgar flex 38; anular flex 45; menique flex 42
+O,horizontal,14,,,0.16,0.42,0.0,menique-pulgar contacto,0.4,indice-pulgar contacto 0.07; medio-pulgar contacto 0.11; anular-pulgar contacto 0.16; menique-pulgar contacto 0.40
+X,horizontal,14,11.41,57.42,,,0.0,menique flex,54.58,indice flex 11; medio flex 3; anular flex 13; menique flex 55

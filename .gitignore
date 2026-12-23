@@ -1,0 +1,72 @@
+# Datasets — JSON corpus generados (cientos de MB cada uno)
+Dataset_*/
+Dataset_VITA_JSON/
+
+# Keypoints raw extraídos de video
+VITA_KEYPOINTS_*/
+
+# Videos de referencia y descargados
+Videos_*/
+
+# Directorios de auditoría (generados por el pipeline)
+auditoria_*/
+
+# Histórico y herramientas internas
+historico/
+
+# Manifiestos generados por el pipeline
+manifest_procesamiento*.csv
+manifest_v5_*.csv
+manifest_v5.*.csv
+regen_*.txt
+
+# Log del worker local del procesador de video
+worker_local.log
+
+# Respaldos de las letras reemplazadas por promover_glosa.py
+respaldos_promocion/
+
+# Caches y logs generados
+cache_*.json
+coordenadas_*.json
+glosas_*.txt
+
+# Videos de referencia
+*.mp4
+*.avi
+*.mov
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Credenciales (usar .env.example como plantilla)
+.env
+.env.*
+!.env.example
+
+# Backups y resultados intermedios de re-scoring y auditorías (regenerables;
+# no se versionan). Patrones específicos: hay CSV de corpus que sí se versionan.
+backup_metadata_*.jsonl
+rescoring_v5*_*.csv
+audit_finger_stability_*.csv
+
+# Salida de errores de corridas largas
+*.err
+
+# Datos del corpus: no se versionan (ver README, sección Data)
+*.webm
+*.mkv
+*.avi
+*.mov
+JSON_VITA/

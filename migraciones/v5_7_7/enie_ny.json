@@ -1,0 +1,545 @@
+{
+ "descripcion": "Renombrados Ñ -> NY de la migración v5.7.7 (ids_glosa.generar_glosa_id). Se reescribió metadata.glosa con el nombre nuevo. Los objetos viejos siguen en el bucket.",
+ "renombrados": {
+  "ACOMPANAR": {
+   "nuevo": "ACOMPANYAR",
+   "glosa_del_video": "ACOMPAÑAR",
+   "titulo": "ACOMPAÑAR",
+   "sha256_gz": "cbeb605e3552aeb1"
+  },
+  "ALBANIL": {
+   "nuevo": "ALBANYIL",
+   "glosa_del_video": "ALBAÑIL",
+   "titulo": "ALBAÑIL",
+   "sha256_gz": "cd3cad56502f5d2c"
+  },
+  "ALINAR": {
+   "nuevo": "ALINYAR",
+   "glosa_del_video": "ALIÑAR",
+   "titulo": "ALIÑAR",
+   "sha256_gz": "15f81a1732d154a6"
+  },
+  "ALINO": {
+   "nuevo": "ALINYO",
+   "glosa_del_video": "ALIÑO",
+   "titulo": "ALIÑO",
+   "sha256_gz": "ded5e39fc196a780"
+  },
+  "ANADIR": {
+   "nuevo": "ANYADIR",
+   "glosa_del_video": "AÑADIR",
+   "titulo": "AÑADIR",
+   "sha256_gz": "98a624d34f56e40b"
+  },
+  "ANO_VAR02": {
+   "nuevo": "ANYO",
+   "glosa_del_video": "AÑO",
+   "titulo": "AÑO",
+   "sha256_gz": "cb3b0fceb386e343"
+  },
+  "ARANA": {
+   "nuevo": "ARANYA",
+   "glosa_del_video": "ARAÑA",
+   "titulo": "ARAÑA",
+   "sha256_gz": "1c5036024979eb44"
+  },
+  "BANAR": {
+   "nuevo": "BANYAR",
+   "glosa_del_video": "BAÑAR",
+   "titulo": "BAÑAR",
+   "sha256_gz": "b7a7710effb856db"
+  },
+  "BANO": {
+   "nuevo": "BANYO",
+   "glosa_del_video": "BAÑO",
+   "titulo": "BAÑO",
+   "sha256_gz": "2562433aa85eb83e"
+  },
+  "BANO_VAR02": {
+   "nuevo": "BANYO_VAR02",
+   "glosa_del_video": "BAÑO",
+   "titulo": "BAÑO",
+   "sha256_gz": "cab6eab488660c38"
+  },
+  "CANAR": {
+   "nuevo": "CANYAR",
+   "glosa_del_video": "CAÑAR",
+   "titulo": "CAÑAR",
+   "sha256_gz": "1b56c855f663d635"
+  },
+  "CANA_VAR02": {
+   "nuevo": "CANYA",
+   "glosa_del_video": "CAÑA",
+   "titulo": "CAÑA",
+   "sha256_gz": "7715a4057ea3d82c"
+  },
+  "CANON_VAR02": {
+   "nuevo": "CANYON",
+   "glosa_del_video": "CAÑÓN",
+   "titulo": "CAÑÓN",
+   "sha256_gz": "1987760830b4c1e6"
+  },
+  "CARINOSO": {
+   "nuevo": "CARINYOSO",
+   "glosa_del_video": "CARIÑOSO",
+   "titulo": "Cariñoso, a",
+   "sha256_gz": "a578d6cbff1cbb90"
+  },
+  "CASTANO": {
+   "nuevo": "CASTANYO",
+   "glosa_del_video": "CASTAÑO",
+   "titulo": "CASTAÑO",
+   "sha256_gz": "05691bde399af73f"
+  },
+  "CASTANUELA": {
+   "nuevo": "CASTANYUELA",
+   "glosa_del_video": "CASTAÑUELA",
+   "titulo": "CASTAÑUELA",
+   "sha256_gz": "1bd72fa219a4453e"
+  },
+  "CHAMPINON": {
+   "nuevo": "CHAMPINYON",
+   "glosa_del_video": "CHAMPIÑÓN",
+   "titulo": "CHAMPIÑÓN",
+   "sha256_gz": "befe003c998f0029"
+  },
+  "CIGUENA": {
+   "nuevo": "CIGUENYA",
+   "glosa_del_video": "CIGÜEÑA",
+   "titulo": "Cigüeña",
+   "sha256_gz": "564ab77a80ff9a18"
+  },
+  "COMERSE_LAS_UNAS": {
+   "nuevo": "COMERSE_LAS_UNYAS",
+   "glosa_del_video": "COMERSE LAS UÑAS",
+   "titulo": "COMERSE LAS UÑAS",
+   "sha256_gz": "8f27fc2c502f84a7"
+  },
+  "COMPANERA": {
+   "nuevo": "COMPANYERA",
+   "glosa_del_video": "COMPAÑERA",
+   "titulo": "COMPAÑERA",
+   "sha256_gz": "feb4da4877f1360d"
+  },
+  "COMPANERO": {
+   "nuevo": "COMPANYERO",
+   "glosa_del_video": "COMPAÑERO",
+   "titulo": "COMPAÑERO A",
+   "sha256_gz": "3a53517c807b6182"
+  },
+  "CUMPLEANOS": {
+   "nuevo": "CUMPLEANYOS",
+   "glosa_del_video": "CUMPLEAÑOS",
+   "titulo": "CUMPLEAÑOS",
+   "sha256_gz": "002f82c564a3f304"
+  },
+  "CUNADO": {
+   "nuevo": "CUNYADO",
+   "glosa_del_video": "CUÑADO",
+   "titulo": "CUÑADO",
+   "sha256_gz": "6f9b37c6ed1f2a8d"
+  },
+  "DANADO": {
+   "nuevo": "DANYADO",
+   "glosa_del_video": "DAÑADO",
+   "titulo": "DAÑADO A",
+   "sha256_gz": "40bd1b58b214b02d"
+  },
+  "DANAR": {
+   "nuevo": "DANYAR",
+   "glosa_del_video": "DAÑAR",
+   "titulo": "DAÑAR",
+   "sha256_gz": "1c6ef72823e5dffa"
+  },
+  "DISENADOR_A_GRAFICO": {
+   "nuevo": "DISENYADOR_A_GRAFICO",
+   "glosa_del_video": "DISEÑADOR A GRAFICO",
+   "titulo": "DISEÑADOR A GRAFICO A",
+   "sha256_gz": "cc477a4990691928"
+  },
+  "DISENAR": {
+   "nuevo": "DISENYAR",
+   "glosa_del_video": "DISEÑAR",
+   "titulo": "Diseñar",
+   "sha256_gz": "fd07c27131083e60"
+  },
+  "DISENO": {
+   "nuevo": "DISENYO",
+   "glosa_del_video": "DISEÑO",
+   "titulo": "Diseño",
+   "sha256_gz": "40a0d6e99004832e"
+  },
+  "DISENO_GRAFICO": {
+   "nuevo": "DISENYO_GRAFICO",
+   "glosa_del_video": "DISEÑO GRÁFICO",
+   "titulo": "DISEÑO GRÁFICO",
+   "sha256_gz": "9f1090ad2a4d7012"
+  },
+  "DUENO": {
+   "nuevo": "DUENYO",
+   "glosa_del_video": "DUEÑO",
+   "titulo": "DUEÑO A",
+   "sha256_gz": "7ceb95f7d70b85df"
+  },
+  "ENGANO_ENGANAR_VAR02": {
+   "nuevo": "ENGANYO_ENGANYAR",
+   "glosa_del_video": "ENGAÑO ENGAÑAR",
+   "titulo": "ENGAÑO ENGAÑAR",
+   "sha256_gz": "ec10c3cf445ecbbe"
+  },
+  "ENSENAR_VAR02": {
+   "nuevo": "ENSENYAR",
+   "glosa_del_video": "ENSEÑAR",
+   "titulo": "ENSEÑAR",
+   "sha256_gz": "032ac4557a4ca775"
+  },
+  "EN_LA_MANANA": {
+   "nuevo": "EN_LA_MANYANA",
+   "glosa_del_video": "EN LA MAÑANA",
+   "titulo": "EN LA MAÑANA",
+   "sha256_gz": "38f3d7ff3c5d3f4d"
+  },
+  "ESMALTE_DE_UNAS": {
+   "nuevo": "ESMALTE_DE_UNYAS",
+   "glosa_del_video": "ESMALTE DE UÑAS",
+   "titulo": "ESMALTE DE UÑAS",
+   "sha256_gz": "2d0b9387a173f7f9"
+  },
+  "ESPANA": {
+   "nuevo": "ESPANYA",
+   "glosa_del_video": "ESPAÑA",
+   "titulo": "ESPAÑA",
+   "sha256_gz": "8744bbaa22e6d049"
+  },
+  "ESPANOL": {
+   "nuevo": "ESPANYOL",
+   "glosa_del_video": "ESPAÑOL",
+   "titulo": "Español",
+   "sha256_gz": "7d65353150d196b5"
+  },
+  "ESTRENIDO": {
+   "nuevo": "ESTRENYIDO",
+   "glosa_del_video": "ESTREÑIDO",
+   "titulo": "ESTREÑIDO A",
+   "sha256_gz": "c09180bc2716550a"
+  },
+  "ESTRENIMIENTO_VAR02": {
+   "nuevo": "ESTRENYIMIENTO",
+   "glosa_del_video": "ESTREÑIMIENTO",
+   "titulo": "ESTREÑIMIENTO",
+   "sha256_gz": "ba78406fa241038d"
+  },
+  "EXTRANAR_VAR02": {
+   "nuevo": "EXTRANYAR",
+   "glosa_del_video": "EXTRAÑAR",
+   "titulo": "EXTRAÑAR",
+   "sha256_gz": "ba806003ec19fd12"
+  },
+  "GRAN_BRETANA": {
+   "nuevo": "GRAN_BRETANYA",
+   "glosa_del_video": "GRAN BRETAÑA",
+   "titulo": "GRAN BRETAÑA",
+   "sha256_gz": "e613aa03da1fc74c"
+  },
+  "GRUNIR": {
+   "nuevo": "GRUNYIR",
+   "glosa_del_video": "GRUÑIR",
+   "titulo": "GRUÑIR",
+   "sha256_gz": "f928068fab72e80d"
+  },
+  "GRUNON": {
+   "nuevo": "GRUNYON",
+   "glosa_del_video": "GRUÑON",
+   "titulo": "GRUÑON",
+   "sha256_gz": "d687a6c68d2e0241"
+  },
+  "GRUNONA": {
+   "nuevo": "GRUNYONA",
+   "glosa_del_video": "GRUÑONA",
+   "titulo": "GRUÑONA",
+   "sha256_gz": "0608dcece168fd66"
+  },
+  "LIMA_DE_UNAS": {
+   "nuevo": "LIMA_DE_UNYAS",
+   "glosa_del_video": "LIMA DE UÑAS",
+   "titulo": "LIMA DE UÑAS",
+   "sha256_gz": "c0cc45ec92218eb8"
+  },
+  "MANANA": {
+   "nuevo": "MANYANA",
+   "glosa_del_video": "MAÑANA",
+   "titulo": "MAÑANA",
+   "sha256_gz": "86d2be46dceef07b"
+  },
+  "MAQUENO": {
+   "nuevo": "MAQUENYO",
+   "glosa_del_video": "MAQUEÑO",
+   "titulo": "MAQUEÑO",
+   "sha256_gz": "7cb59026702f9c30"
+  },
+  "MIGRANA": {
+   "nuevo": "MIGRANYA",
+   "glosa_del_video": "MIGRAÑA",
+   "titulo": "MIGRAÑA",
+   "sha256_gz": "bad6f5944ed6fdaf"
+  },
+  "MONO_ARANA": {
+   "nuevo": "MONO_ARANYA",
+   "glosa_del_video": "MONO ARAÑA",
+   "titulo": "MONO ARAÑA",
+   "sha256_gz": "f38121143100290f"
+  },
+  "MUNECA": {
+   "nuevo": "MUNYECA",
+   "glosa_del_video": "MUÑECA",
+   "titulo": "MUÑECA",
+   "sha256_gz": "f9ddd70ac2172108"
+  },
+  "MUNECA_VAR02": {
+   "nuevo": "MUNYECA_VAR02",
+   "glosa_del_video": "MUÑECA",
+   "titulo": "MUÑECA",
+   "sha256_gz": "b5b4c59852bd4c31"
+  },
+  "MUNEQUERA_Y_CINTILLO": {
+   "nuevo": "MUNYEQUERA_Y_CINTILLO",
+   "glosa_del_video": "MUÑEQUERA Y CINTILLO",
+   "titulo": "Muñequera y cintillo",
+   "sha256_gz": "f8d2c057c3d645d3"
+  },
+  "NAVIDENO": {
+   "nuevo": "NAVIDENYO",
+   "glosa_del_video": "NAVIDEÑO",
+   "titulo": "NAVIDEÑO A",
+   "sha256_gz": "f0475c2b8058a596"
+  },
+  "NINA": {
+   "nuevo": "NINYA",
+   "glosa_del_video": "NIÑA",
+   "titulo": "086 NIÑA",
+   "sha256_gz": "1a6a947f653b32f4"
+  },
+  "NINA_VAR02": {
+   "nuevo": "NINYA_VAR02",
+   "glosa_del_video": "NIÑA",
+   "titulo": "NIÑA",
+   "sha256_gz": "ee2c22913c283c63"
+  },
+  "NINA_VAR03": {
+   "nuevo": "NINYA_VAR03",
+   "glosa_del_video": "NIÑA",
+   "titulo": "NIÑA",
+   "sha256_gz": "b01ceb330dd195a3"
+  },
+  "NINO": {
+   "nuevo": "NINYO",
+   "glosa_del_video": "NIÑO",
+   "titulo": "087 NIÑO",
+   "sha256_gz": "884343d423c024fa"
+  },
+  "NINO_VAR02": {
+   "nuevo": "NINYO_VAR02",
+   "glosa_del_video": "NIÑO",
+   "titulo": "NIÑO",
+   "sha256_gz": "3e734b067c39d3ee"
+  },
+  "NINO_VAR03": {
+   "nuevo": "NINYO_VAR03",
+   "glosa_del_video": "NIÑO",
+   "titulo": "NIÑO",
+   "sha256_gz": "560717a69d3439f1"
+  },
+  "OTONO": {
+   "nuevo": "OTONYO",
+   "glosa_del_video": "OTOÑO",
+   "titulo": "OTOÑO",
+   "sha256_gz": "392d864d331a4c0c"
+  },
+  "PANAL": {
+   "nuevo": "PANYAL",
+   "glosa_del_video": "PAÑAL",
+   "titulo": "PAÑAL",
+   "sha256_gz": "7e6ef3b1bf805396"
+  },
+  "PANO": {
+   "nuevo": "PANYO",
+   "glosa_del_video": "PAÑO",
+   "titulo": "PAÑO",
+   "sha256_gz": "e2bc36247b7eca3f"
+  },
+  "PANOLETA": {
+   "nuevo": "PANYOLETA",
+   "glosa_del_video": "PAÑOLETA",
+   "titulo": "Pañoleta",
+   "sha256_gz": "b50bfbcb2158e938"
+  },
+  "PANO_VAR02": {
+   "nuevo": "PANYO_VAR02",
+   "glosa_del_video": "PAÑO",
+   "titulo": "Paño",
+   "sha256_gz": "54819f287c1de5db"
+  },
+  "PANUELO": {
+   "nuevo": "PANYUELO",
+   "glosa_del_video": "PAÑUELO",
+   "titulo": "PAÑUELO",
+   "sha256_gz": "0651f8affd528505"
+  },
+  "PEQUENO": {
+   "nuevo": "PEQUENYO",
+   "glosa_del_video": "PEQUEÑO",
+   "titulo": "PEQUEÑO A",
+   "sha256_gz": "74f4866785c9f7c2"
+  },
+  "PESTANA": {
+   "nuevo": "PESTANYA",
+   "glosa_del_video": "PESTAÑA",
+   "titulo": "Pestaña",
+   "sha256_gz": "43c7ac559ea606b1"
+  },
+  "PESTANAS": {
+   "nuevo": "PESTANYAS",
+   "glosa_del_video": "PESTAÑAS",
+   "titulo": "PESTAÑAS",
+   "sha256_gz": "f816b6a609958a65"
+  },
+  "PINA": {
+   "nuevo": "PINYA",
+   "glosa_del_video": "PIÑA",
+   "titulo": "PIÑA",
+   "sha256_gz": "77cb7e3137860114"
+  },
+  "PINATA": {
+   "nuevo": "PINYATA",
+   "glosa_del_video": "PIÑATA",
+   "titulo": "PIÑATA",
+   "sha256_gz": "beef7f927231ff51"
+  },
+  "PINATA_VAR02": {
+   "nuevo": "PINYATA_VAR02",
+   "glosa_del_video": "PIÑATA",
+   "titulo": "PIÑATA",
+   "sha256_gz": "f7f96c2ae0c60d47"
+  },
+  "PIRANA": {
+   "nuevo": "PIRANYA",
+   "glosa_del_video": "PIRAÑA",
+   "titulo": "PIRAÑA",
+   "sha256_gz": "b6067e3de112f2e0"
+  },
+  "POR_LA_MANANA": {
+   "nuevo": "POR_LA_MANYANA",
+   "glosa_del_video": "POR LA MAÑANA",
+   "titulo": "POR LA MAÑANA",
+   "sha256_gz": "eeb5602861a96529"
+  },
+  "RESENA": {
+   "nuevo": "RESENYA",
+   "glosa_del_video": "RESEÑA",
+   "titulo": "RESEÑA",
+   "sha256_gz": "9a68f1c3e8a75e72"
+  },
+  "RESENAR": {
+   "nuevo": "RESENYAR",
+   "glosa_del_video": "RESEÑAR",
+   "titulo": "RESEÑAR",
+   "sha256_gz": "e95c52ec4d1c8934"
+  },
+  "RINON": {
+   "nuevo": "RINYON",
+   "glosa_del_video": "RIÑON",
+   "titulo": "RIÑON",
+   "sha256_gz": "bf99cb6e381fba3e"
+  },
+  "RISUENA": {
+   "nuevo": "RISUENYA",
+   "glosa_del_video": "RISUEÑA",
+   "titulo": "RISUEÑA",
+   "sha256_gz": "cbfc64ee54e02ace"
+  },
+  "RISUENO_VAR02": {
+   "nuevo": "RISUENYO",
+   "glosa_del_video": "RISUEÑO",
+   "titulo": "RISUEÑO",
+   "sha256_gz": "02dbceae5e223ea5"
+  },
+  "SENOR": {
+   "nuevo": "SENYOR",
+   "glosa_del_video": "SEÑOR",
+   "titulo": "SEÑOR",
+   "sha256_gz": "9c96c9e741f476ca"
+  },
+  "SENORA": {
+   "nuevo": "SENYORA",
+   "glosa_del_video": "SEÑORA",
+   "titulo": "SEÑORA",
+   "sha256_gz": "efb94c21dfe0b004"
+  },
+  "SENORITA": {
+   "nuevo": "SENYORITA",
+   "glosa_del_video": "SEÑORITA",
+   "titulo": "SEÑORITA",
+   "sha256_gz": "d5fcdfc252b655dc"
+  },
+  "SONAR_VAR02": {
+   "nuevo": "SONYAR",
+   "glosa_del_video": "SOÑAR",
+   "titulo": "SOÑAR",
+   "sha256_gz": "b1fc2f07e3c6d672"
+  },
+  "SUENO": {
+   "nuevo": "SUENYO",
+   "glosa_del_video": "SUEÑO",
+   "titulo": "SUEÑO",
+   "sha256_gz": "0db0085e63dc249f"
+  },
+  "SUENO_VAR02": {
+   "nuevo": "SUENYO_VAR02",
+   "glosa_del_video": "SUEÑO",
+   "titulo": "Sueño",
+   "sha256_gz": "b6eb1c9ecb872de4"
+  },
+  "TACANO": {
+   "nuevo": "TACANYO",
+   "glosa_del_video": "TACAÑO",
+   "titulo": "TACAÑO A",
+   "sha256_gz": "e8a69a7422298873"
+  },
+  "TAMANO": {
+   "nuevo": "TAMANYO",
+   "glosa_del_video": "TAMAÑO",
+   "titulo": "TAMAÑO",
+   "sha256_gz": "77ef879055f99c85"
+  },
+  "TELARANA": {
+   "nuevo": "TELARANYA",
+   "glosa_del_video": "TELARAÑA",
+   "titulo": "TELARAÑA",
+   "sha256_gz": "ffc6ddeb91ff6abe"
+  },
+  "TENIR": {
+   "nuevo": "TENYIR",
+   "glosa_del_video": "TEÑIR",
+   "titulo": "TEÑIR",
+   "sha256_gz": "9c1a9ef5a2a8e861"
+  },
+  "TINA_DE_BANO": {
+   "nuevo": "TINA_DE_BANYO",
+   "glosa_del_video": "TINA DE BAÑO",
+   "titulo": "TINA DE BAÑO",
+   "sha256_gz": "eb0b5268111b8f51"
+  },
+  "TOMATE_RINON": {
+   "nuevo": "TOMATE_RINYON",
+   "glosa_del_video": "TOMATE RIÑON",
+   "titulo": "TOMATE RIÑON",
+   "sha256_gz": "8971400e63e33c1c"
+  },
+  "UNA": {
+   "nuevo": "UNYA",
+   "glosa_del_video": "UÑA",
+   "titulo": "UÑA",
+   "sha256_gz": "c189e95634c10690"
+  }
+ }
+}

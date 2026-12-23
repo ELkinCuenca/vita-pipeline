@@ -1,0 +1,203 @@
+{
+ "descripcion": "Archivos quitados del índice en la migración v5.7.7 por ser el mismo video procesado dos veces. Se conserva el que Unity elegiría (calidad, cobertura, hueco, frames; en empate, el nombre menor). Los objetos siguen en el bucket.",
+ "quitados": {
+  "AMAZONAS_VAR02": {
+   "glosa": "AMAZONAS",
+   "video": "tfoxst-wt3k",
+   "se_conserva": "AMAZONAS",
+   "calidad": "ALTA"
+  },
+  "ANFIBIO_VAR02": {
+   "glosa": "ANFIBIO",
+   "video": "SU97hJUBwAs",
+   "se_conserva": "ANFIBIO",
+   "calidad": "ALTA"
+  },
+  "BENEFICIO_VAR02": {
+   "glosa": "BENEFICIO",
+   "video": "ugv3-qTMWF4",
+   "se_conserva": "BENEFICIO",
+   "calidad": "ALTA"
+  },
+  "BOLIVAR_VAR02": {
+   "glosa": "BOLIVAR",
+   "video": "swOav7EzL_g",
+   "se_conserva": "BOLIVAR",
+   "calidad": "ALTA"
+  },
+  "CAPITAL_VAR03": {
+   "glosa": "CAPITAL",
+   "video": "Opj7IWyU8nw",
+   "se_conserva": "CAPITAL_VAR02",
+   "calidad": "ALTA"
+  },
+  "CAPITULO_VAR02": {
+   "glosa": "CAPITULO",
+   "video": "s5kjKI_8IfY",
+   "se_conserva": "CAPITULO",
+   "calidad": "ALTA"
+  },
+  "CARPETA_VAR02": {
+   "glosa": "CARPETA",
+   "video": "PYLMy3DyBXo",
+   "se_conserva": "CARPETA",
+   "calidad": "ALTA"
+  },
+  "CERTIFICADO_DE_DEPOSITO_VAR02": {
+   "glosa": "CERTIFICADO_DE_DEPOSITO",
+   "video": "A-MFD8Mhe1Y",
+   "se_conserva": "CERTIFICADO_DE_DEPOSITO",
+   "calidad": "ALTA"
+  },
+  "CUADERNO_VAR02": {
+   "glosa": "CUADERNO",
+   "video": "we_0ixb7kw0",
+   "se_conserva": "CUADERNO",
+   "calidad": "ALTA"
+  },
+  "DISCIPULO_VAR02": {
+   "glosa": "DISCIPULO",
+   "video": "CwefjlTuwrE",
+   "se_conserva": "DISCIPULO",
+   "calidad": "ALTA"
+  },
+  "DISTANCIAMIENTO_VAR02": {
+   "glosa": "DISTANCIAMIENTO",
+   "video": "hTUVhSDVKQ0",
+   "se_conserva": "DISTANCIAMIENTO",
+   "calidad": "MEDIA"
+  },
+  "ESPIRITU_VAR03": {
+   "glosa": "ESPIRITU",
+   "video": "xn6sl0dbmGs",
+   "se_conserva": "ESPIRITU_VAR02",
+   "calidad": "ALTA"
+  },
+  "EXAGERAR_VAR02": {
+   "glosa": "EXAGERAR",
+   "video": "MKqd7EN5nhk",
+   "se_conserva": "EXAGERAR",
+   "calidad": "ALTA"
+  },
+  "FUERA_VAR03": {
+   "glosa": "FUERA",
+   "video": "Ks8OjBiWL-k",
+   "se_conserva": "FUERA",
+   "calidad": "ALTA"
+  },
+  "GOMA_VAR03": {
+   "glosa": "GOMA",
+   "video": "wD94ZQbXHgY",
+   "se_conserva": "GOMA",
+   "calidad": "ALTA"
+  },
+  "HABIL_VAR02": {
+   "glosa": "HABIL",
+   "video": "qVrEk6s3bgQ",
+   "se_conserva": "HABIL",
+   "calidad": "ALTA"
+  },
+  "INCREPAR_VAR02": {
+   "glosa": "INCREPAR",
+   "video": "eYwwFB4myOA",
+   "se_conserva": "INCREPAR",
+   "calidad": "MEDIA"
+  },
+  "INGENIERO_VAR03": {
+   "glosa": "INGENIERO",
+   "video": "2s6GujNmbOs",
+   "se_conserva": "INGENIERO_VAR02",
+   "calidad": "ALTA"
+  },
+  "JEFATURA_VAR02": {
+   "glosa": "JEFATURA",
+   "video": "PY1vlwLKrRQ",
+   "se_conserva": "JEFATURA",
+   "calidad": "MEDIA"
+  },
+  "JUEGO_DE_DESTREZA_VAR02": {
+   "glosa": "JUEGO_DE_DESTREZA",
+   "video": "s6HiZNIaumI",
+   "se_conserva": "JUEGO_DE_DESTREZA",
+   "calidad": "ALTA"
+  },
+  "KARATE_VAR02": {
+   "glosa": "KARATE",
+   "video": "G8dFJwjWAsc",
+   "se_conserva": "KARATE",
+   "calidad": "ALTA"
+  },
+  "LOJA1_VAR02": {
+   "glosa": "LOJA1",
+   "video": "xbtTSudrNDk",
+   "se_conserva": "LOJA1",
+   "calidad": "ALTA"
+  },
+  "MADRUGADA_VAR02": {
+   "glosa": "MADRUGADA",
+   "video": "1JagW0MsKnA",
+   "se_conserva": "MADRUGADA",
+   "calidad": "MEDIA"
+  },
+  "MATRICULA_VAR02": {
+   "glosa": "MATRICULA",
+   "video": "dxE1pf9I4Sc",
+   "se_conserva": "MATRICULA",
+   "calidad": "ALTA"
+  },
+  "NINA_VAR04": {
+   "glosa": "NINA",
+   "video": "unbYI4TrIYU",
+   "se_conserva": "NINA_VAR03",
+   "calidad": "ALTA"
+  },
+  "ORACION_VAR02": {
+   "glosa": "ORACION",
+   "video": "0uDpcjP24k4",
+   "se_conserva": "ORACION",
+   "calidad": "ALTA"
+  },
+  "PERIODICO_VAR02": {
+   "glosa": "PERIODICO",
+   "video": "yfgYLfcq8Zw",
+   "se_conserva": "PERIODICO",
+   "calidad": "ALTA"
+  },
+  "PRODUCIR_VAR02": {
+   "glosa": "PRODUCIR",
+   "video": "mIRAIeNUn08",
+   "se_conserva": "PRODUCIR",
+   "calidad": "ALTA"
+  },
+  "PROFESORES_VAR02": {
+   "glosa": "PROFESORES",
+   "video": "nMhIR216axQ",
+   "se_conserva": "PROFESORES",
+   "calidad": "ALTA"
+  },
+  "RASPON_VAR02": {
+   "glosa": "RASPON",
+   "video": "p_UvbuTg4aI",
+   "se_conserva": "RASPON",
+   "calidad": "ALTA"
+  },
+  "ROTULO_VAR02": {
+   "glosa": "ROTULO",
+   "video": "3AsLOuqCft8",
+   "se_conserva": "ROTULO",
+   "calidad": "ALTA"
+  },
+  "SECUENCIA_VAR02": {
+   "glosa": "SECUENCIA",
+   "video": "gvXMomIKSL0",
+   "se_conserva": "SECUENCIA",
+   "calidad": "ALTA"
+  },
+  "VENENOSO_VAR02": {
+   "glosa": "VENENOSO",
+   "video": "GnihCu14Tbc",
+   "se_conserva": "VENENOSO",
+   "calidad": "ALTA"
+  }
+ }
+}
